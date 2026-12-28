@@ -79,6 +79,7 @@ Agents fail silently. Cost per successful task goes unmeasured. Evals don't matc
 - [`examples/ci-coding-agent`](examples/ci-coding-agent) — coding agent in CI, PR verdict comment.
 - [`examples/skill-check`](examples/skill-check) — skill contract + golden tasks.
 - [`examples/verify-before-install`](examples/verify-before-install) — five-minute gate before installing a third-party skill.
+- [`examples/secret-gate`](examples/secret-gate) — pre-push secret-scanning gate: PASS to push, BLOCK to stop.
 
 ## Roadmap
 
