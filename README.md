@@ -80,6 +80,7 @@ Agents fail silently. Cost per successful task goes unmeasured. Evals don't matc
 - [`examples/skill-check`](examples/skill-check) — skill contract + golden tasks.
 - [`examples/verify-before-install`](examples/verify-before-install) — five-minute gate before installing a third-party skill.
 - [`examples/secret-gate`](examples/secret-gate) — pre-push secret-scanning gate: PASS to push, BLOCK to stop.
+- [`examples/custody-gate`](examples/custody-gate) — custody gate: credentials, retention, permissions, protocol version, evidence — PASS to ship, BLOCK to stop.
 
 ## Roadmap
 
